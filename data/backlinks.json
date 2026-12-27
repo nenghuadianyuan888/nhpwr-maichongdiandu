@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-27T12:46:07+08:00",
+  "updated_at": "2026-12-27T23:51:01+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -80,16 +80,48 @@
       "http_status": 200,
       "verified_at": "2026-12-27T12:46:07+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-27",
+      "platform": "meweblink",
+      "topic_title": "NH POWER Pulse Plating Supply",
+      "article_url": "https://maichongdiandu.nhpwr.com/",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://meweblink.com/site/16151-maichongdiandu-nhpwr-com/",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-27T23:50:55+08:00",
+      "error": "",
+      "kind": "directory_one_time"
+    },
+    {
+      "date": "2026-12-27",
+      "platform": "chipjourney",
+      "topic_title": "NH POWER Pulse Plating Supply",
+      "article_url": "https://maichongdiandu.nhpwr.com/",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://chipjourney.com/directory/submit/?received=1",
+      "status": "submitted_unverified",
+      "link_verified": false,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-27T23:51:01+08:00",
+      "error": "submitted; pending editorial review: Submit Your Website for Free | ChipJourney Directory {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Submit Your Website for Free | ChipJourney Direc",
+      "kind": "directory_one_time"
     }
   ],
   "summary": {
-    "total": 5,
-    "published": 4,
-    "submitted_unverified": 0,
+    "total": 7,
+    "published": 5,
+    "submitted_unverified": 1,
     "failed": 1,
     "platforms": [
+      "chipjourney",
       "develif",
       "markdown.page",
+      "meweblink",
       "rentry.org",
       "terralink",
       "yeet.md"
