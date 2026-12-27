@@ -1,0 +1,28 @@
+[
+ {
+  "date": "2026-12-27",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n09",
+   "n10",
+   "n11"
+  ],
+  "titles": [
+   "大电流脉冲电源选大不选小？模具电镀的余量、冷却与进线平衡",
+   "双极性脉冲电源多段程序在挂镀中的应用：分段参数与切换逻辑",
+   "占空比与能耗：硬质阳极氧化脉冲电源在微弧氧化的省电逻辑"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n09.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n09.html",
+   "https://maichongdiandu.nhpwr.com/news/n10.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n10.html",
+   "https://maichongdiandu.nhpwr.com/news/n11.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n11.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-27 12:37:27 +0800"
+ }
+]

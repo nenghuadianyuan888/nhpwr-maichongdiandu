@@ -1,0 +1,80 @@
+[
+ {
+  "id": "n09",
+  "date": "2026-12-27",
+  "cat": "选型指南",
+  "img": "p14",
+  "title": "大电流脉冲电源选大不选小？模具电镀的余量、冷却与进线平衡",
+  "summary": "产线加机、加槽之后，大电流脉冲电源的容量和冷却是否还够，需要重新核算。",
+  "body": [
+   "产线加机、加槽之后，大电流脉冲电源的容量和冷却是否还够，需要重新核算。",
+   "模具电镀对电源的核心要求是镀层硬度与棱角均匀性，现场常见的问题是棱角镀层堆积、凹槽镀层偏薄。",
+   "以NH-HC系列大电流脉冲电源为例：NH-HC 系列大电流脉冲电源面向电镀、电解抛光、脉冲充磁、电磁成形与激光泵浦等低压大电流负载，输出电流 1 kA–10 kA，低回路阻抗设计，铜排或母排输出，可选水冷与强制风冷，支持多路并联与外部触发。其特点包括低回路阻抗、外部触发同步；参数方面，冷却方式：强迫风冷 / 水冷，脉冲频率：1 Hz–10 kHz。具体型号可按工况进一步确认。",
+   "按本工况核算：有效面积 312 dm²、电流密度 5.9 A/dm² 时，平均电流约 1841 A；占空比 35% 对应的峰值电流约 5260 A，脉冲频率 800 Hz 时脉宽约 437 μs（脉宽 = 占空比 ÷ 频率）。按槽压 12 V 估算平均功率约 22.1 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-HC 系列中选择 10 kA 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "多台大电流脉冲电源并联时要注意均流与同步：输出线缆长度与阻抗尽量一致，触发信号统一分配；若工艺需要多槽独立控制，则优先按槽分开供电，避免相互干扰。",
+   "文中给出的区间为工程经验参考，最终参数以双方确认的技术协议为准。需要进一步核算时，可提供工件面积、电压、电流与节拍等条件，由济南能华机电工程师协助确认。"
+  ],
+  "en_title": "Adding capacity with a High Current Pulse Power Supply in Mold electroplating",
+  "en_summary": "Mold electroplating is a typical application for the High Current Pulse Power Supply. The main requirement is cooling method, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Mold electroplating is a typical application for the High Current Pulse Power Supply. The main requirement is cooling method, while common field issues include uneven results between batches.",
+   "The NH-HC series delivers 1 kA to 10 kA at low voltage for plating, electropolishing, pulse magnetizing, electromagnetic forming and laser pumping. Low loop impedance, busbar output, water or forced-air cooling, multi-channel and external trigger options.",
+   "As a worked example, a 312 dm² load at 5.9 A/dm² draws about 1841 A average; at 35% duty the peak current is about 5260 A at 800 Hz (437 µs pulse width), roughly 22.1 kW average at 12 V. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "expand|4|hc|3|2",
+  "sid": "hc",
+  "scene": "模具电镀"
+ },
+ {
+  "id": "n10",
+  "date": "2026-12-27",
+  "cat": "技术文章",
+  "img": "p3",
+  "title": "双极性脉冲电源多段程序在挂镀中的应用：分段参数与切换逻辑",
+  "summary": "挂镀产线要接入 PLC 或 MES 时，双极性脉冲电源的通讯接口和信号定义是集成能否顺利的关键。",
+  "body": [
+   "挂镀产线要接入 PLC 或 MES 时，双极性脉冲电源的通讯接口和信号定义是集成能否顺利的关键。",
+   "做好挂镀的关键，是围绕复杂形状工件的均镀能力把电源参数与负载特性、冷却及外部条件放在一起考虑，否则尖角烧伤、凹处漏镀、挂具接触不良就会反复出现。",
+   "NH-BP系列的定位可以概括为：NH-BP 系列双极性脉冲电源支持正负幅值、脉宽与占空比独立设定，正负换向速度快，适用于微弧氧化、硬质阳极氧化、电镀、电絮凝与真空镀膜偏压等需要正负交替供电的工艺，可有效抑制极板钝化、改善膜层致密性与结合力。选型时重点核对多段程序与快速换向，并对照「输出波形：正负不对称方波 / 双极性」「负向电压：0–300 V（按机型）」等指标。",
+   "按本工况核算：有效面积 412 dm²、电流密度 6.0 A/dm² 时，平均电流约 2472 A；占空比 80% 对应的峰值电流约 3090 A，脉冲频率 1000 Hz 时脉宽约 800 μs（脉宽 = 占空比 ÷ 频率）。按槽压 6 V 估算平均功率约 14.8 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。NH-BP 系列的产品谱系为 10 kW–200 kW，本工况的峰值与连续容量需按实际负载折算后再选定具体型号。",
+   "多段程序或配方功能可以把工艺参数固化在电源中，PLC 只需下发配方编号或启动信号。用脉冲或双极性调整正负脉冲比，并设置辅助阳极、加强挂具维护；调试时应先手动确认每一段的占空比与波形，再交给自动流程。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合挂镀工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Connecting a Bipolar Pulse Power Supply to PLC systems in Rack electroplating lines",
+  "en_summary": "Rack electroplating is a typical application for the Bipolar Pulse Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Rack electroplating is a typical application for the Bipolar Pulse Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+   "The NH-BP bipolar series lets positive and negative amplitude, pulse width and duty be set independently. Fast polarity reversal suits micro-arc oxidation, hard anodizing, plating, electrocoagulation and PVD bias.",
+   "As a worked example, a 412 dm² load at 6.0 A/dm² draws about 2472 A average; at 80% duty the peak current is about 3090 A at 1000 Hz (800 µs pulse width), roughly 14.8 kW average at 6 V. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "comm|10|bp|2|3",
+  "sid": "bp",
+  "scene": "挂镀"
+ },
+ {
+  "id": "n11",
+  "date": "2026-12-27",
+  "cat": "行业应用",
+  "img": "p2",
+  "title": "占空比与能耗：硬质阳极氧化脉冲电源在微弧氧化的省电逻辑",
+  "summary": "谈硬质阳极氧化脉冲电源的节能效果，离不开微弧氧化的实际负载特性。下面从能耗构成说起。",
+  "body": [
+   "谈硬质阳极氧化脉冲电源的节能效果，离不开微弧氧化的实际负载特性。下面从能耗构成说起。",
+   "微弧氧化对电源的核心要求是陶瓷膜的厚度和致密性，现场常见的问题是起弧不稳、膜层粗糙、烧蚀。",
+   "以NH-HA系列硬质阳极氧化脉冲电源为例：NH-HA 系列硬质阳极氧化脉冲电源输出 0–750 V 高压脉冲，功率 30 kW–200 kW，适用于铝、镁、钛等有色金属的硬质阳极氧化与微弧氧化工艺，通过脉冲间歇降低槽液温升、减少局部烧蚀，提高膜厚均匀性与致密度。其特点包括高压脉冲输出、双极性可选；参数方面，占空比：20%–95% 可设，输出电压：0–750 V。具体型号可按工况进一步确认。",
+   "以 20 kW 级负载、成膜电压 480 V 为例：平均电流约 42 A，占空比 60% 时峰值电流约 70 A；频率取 500 Hz 对应脉宽约 1200 μs。双极性或换向脉冲下，正脉冲负责成膜、负脉冲负责修复与降温，正负幅值与脉宽需由试片确定。按上述核算，可在 NH-HA 系列中选择 30 kW 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "脉冲电源并非在任何工况都省电，它对能耗的改善来自陶瓷膜的厚度和致密性的优化。建议先做小批量对比测试，记录相同产量下的用电量和药剂用量，再评估改造范围。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合微弧氧化工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Where the energy goes with a Hard Anodizing Pulse Power Supply in Micro-arc oxidation",
+  "en_summary": "Micro-arc oxidation is a typical application for the Hard Anodizing Pulse Power Supply. The main requirement is power margin, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Micro-arc oxidation is a typical application for the Hard Anodizing Pulse Power Supply. The main requirement is power margin, while common field issues include uneven results between batches.",
+   "The NH-HA hard anodizing pulse power supply delivers 0–750 V pulses at 30 kW to 200 kW for hard anodizing of aluminium, magnesium and titanium, reducing bath heating and local burning for uniform, dense coatings.",
+   "For a 20 kW load at 480 V, the average current is about 42 A and the peak current about 70 A at 60% duty (500 Hz, 1200 µs). Under bipolar pulsing the positive pulse builds the film and the negative pulse repairs and cools it. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "energy|14|ha|3|2",
+  "sid": "ha",
+  "scene": "微弧氧化"
+ }
+]
