@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-27T23:51:01+08:00",
+  "updated_at": "2026-12-28T00:04:48+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -110,11 +110,68 @@
       "verified_at": "2026-12-27T23:51:01+08:00",
       "error": "submitted; pending editorial review: Submit Your Website for Free | ChipJourney Directory {\"@context\":\"https://schema.org\",\"@type\":\"WebPage\",\"name\":\"Submit Your Website for Free | ChipJourney Direc",
       "kind": "directory_one_time"
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "zearches",
+      "topic_title": "NH POWER Pulse Plating Supply",
+      "article_url": "https://maichongdiandu.nhpwr.com/",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://zearches.com/booking.php",
+      "status": "awaiting_email",
+      "link_verified": false,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:39+08:00",
+      "error": "email verification pending: code sent to 18766446695@163.com, confirm at zearches.com/booking.php",
+      "kind": "directory_one_time"
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "yeet.md",
+      "topic_title": "占空比与能耗：硬质阳极氧化脉冲电源在微弧氧化的省电逻辑",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n11.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://yeet.md/s/mBrG5vAo",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:41+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "rentry.org",
+      "topic_title": "占空比与能耗：硬质阳极氧化脉冲电源在微弧氧化的省电逻辑",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n11.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://rentry.org/9swr5hmq",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:45+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "markdown.page",
+      "topic_title": "占空比与能耗：硬质阳极氧化脉冲电源在微弧氧化的省电逻辑",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n11.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://markdown.page/eM5C4tNZ",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-28T00:04:48+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 7,
-    "published": 5,
+    "total": 11,
+    "published": 8,
     "submitted_unverified": 1,
     "failed": 1,
     "platforms": [
@@ -124,7 +181,8 @@
       "meweblink",
       "rentry.org",
       "terralink",
-      "yeet.md"
+      "yeet.md",
+      "zearches"
     ]
   }
 }
