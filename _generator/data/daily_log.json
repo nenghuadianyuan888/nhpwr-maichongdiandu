@@ -24,5 +24,31 @@
    "https://maichongdiandu.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-27 12:40:22 +0800"
+ },
+ {
+  "date": "2026-12-28",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n12",
+   "n13",
+   "n14"
+  ],
+  "titles": [
+   "挂镀案例：用NH-HC系列大电流脉冲电源改善尖角烧伤、凹处漏镀、挂具接触不良",
+   "LED 支架电镀采购高频脉冲电源：技术协议里要写清的参数",
+   "双极性脉冲电源的脉宽怎么设？结合不锈钢电解抛光工况讲清计算与边界"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n12.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n12.html",
+   "https://maichongdiandu.nhpwr.com/news/n13.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n13.html",
+   "https://maichongdiandu.nhpwr.com/news/n14.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n14.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-28 10:46:22 +0800"
  }
 ]

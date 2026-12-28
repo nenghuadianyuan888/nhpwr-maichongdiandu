@@ -76,5 +76,83 @@
   "ck": "energy|14|ha|3|2",
   "sid": "ha",
   "scene": "微弧氧化"
+ },
+ {
+  "id": "n12",
+  "date": "2026-12-28",
+  "cat": "行业应用",
+  "img": "p2",
+  "title": "挂镀案例：用NH-HC系列大电流脉冲电源改善尖角烧伤、凹处漏镀、挂具接触不良",
+  "summary": "把大电流脉冲电源用在挂镀，设备能不能发挥效果，取决于工艺配套与日常管理。本文从配置、调试到验收梳理要点。",
+  "body": [
+   "把大电流脉冲电源用在挂镀，设备能不能发挥效果，取决于工艺配套与日常管理。本文从配置、调试到验收梳理要点。",
+   "挂镀的典型难点在于复杂形状工件的均镀能力。如果处理不好，通常会表现为尖角烧伤、凹处漏镀、挂具接触不良。",
+   "NH-HC系列的定位可以概括为：NH-HC 系列大电流脉冲电源面向电镀、电解抛光、脉冲充磁、电磁成形与激光泵浦等低压大电流负载，输出电流 1 kA–10 kA，低回路阻抗设计，铜排或母排输出，可选水冷与强制风冷，支持多路并联与外部触发。选型时重点核对铜排 / 母排输出与低回路阻抗，并对照「占空比：可按工艺设定并限制最大平均电流」「输出电压：0–60 V（按机型）」等指标。",
+   "按本工况核算：有效面积 240 dm²、电流密度 3.1 A/dm² 时，平均电流约 744 A；占空比 60% 对应的峰值电流约 1240 A，脉冲频率 2000 Hz 时脉宽约 300 μs（脉宽 = 占空比 ÷ 频率）。按槽压 15 V 估算平均功率约 11.2 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-HC 系列中选择 3 kA 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "在挂镀产线落地大电流脉冲电源，通常按三步推进：先确认工艺窗口和工件条件，再匹配电源规格，最后用小批量试产验证。用脉冲或双极性调整正负脉冲比，并设置辅助阳极、加强挂具维护，是控制风险的关键一步。",
+   "文中给出的区间为工程经验参考，最终参数以双方确认的技术协议为准。需要进一步核算时，可提供工件面积、电压、电流与节拍等条件，由济南能华机电工程师协助确认。"
+  ],
+  "en_title": "High Current Pulse Power Supply for Rack electroplating: what to check before and after installation",
+  "en_summary": "Rack electroplating is a typical application for the High Current Pulse Power Supply. The main requirement is energy efficiency, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Rack electroplating is a typical application for the High Current Pulse Power Supply. The main requirement is energy efficiency, while common field issues include uneven results between batches.",
+   "The NH-HC series delivers 1 kA to 10 kA at low voltage for plating, electropolishing, pulse magnetizing, electromagnetic forming and laser pumping. Low loop impedance, busbar output, water or forced-air cooling, multi-channel and external trigger options.",
+   "As a worked example, a 240 dm² load at 3.1 A/dm² draws about 744 A average; at 60% duty the peak current is about 1240 A at 2000 Hz (300 µs pulse width), roughly 11.2 kW average at 15 V. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "apply|10|hc|1|3",
+  "sid": "hc",
+  "scene": "挂镀"
+ },
+ {
+  "id": "n13",
+  "date": "2026-12-28",
+  "cat": "选型指南",
+  "img": "p14",
+  "title": "LED 支架电镀采购高频脉冲电源：技术协议里要写清的参数",
+  "summary": "高频脉冲电源到厂后怎么验收？结合LED 支架电镀的实际工况，建议从空载、带载到连续运行分三步确认。",
+  "body": [
+   "高频脉冲电源到厂后怎么验收？结合LED 支架电镀的实际工况，建议从空载、带载到连续运行分三步确认。",
+   "在LED 支架电镀中，工艺人员最关心的指标是镀层反射率与可焊性；一旦参数与负载不匹配，容易出现发黑变暗、镀层疏松、可焊性下降。",
+   "以NH-HF系列高频脉冲电源为例：NH-HF 系列高频脉冲电源输出频率覆盖 10 kHz–300 kHz（可扩展至 1 MHz），采用 IGBT/SiC 高频拓扑与输出滤波设计，兼顾开关损耗、EMC 与波形保真，适用于电镀、臭氧发生、等离子清洗、等离子刻蚀与半导体等高频脉冲工艺。其特点包括机架 / 柜式、低损耗磁件；参数方面，通讯接口：RS485/Modbus RTU，可选以太网，输出频率：10 kHz–300 kHz（可选至 1 MHz）。具体型号可按工况进一步确认。",
+   "按本工况核算：有效面积 319 dm²、电流密度 1.2 A/dm² 时，平均电流约 383 A；占空比 50% 对应的峰值电流约 766 A，脉冲频率 800 Hz 时脉宽约 625 μs（脉宽 = 占空比 ÷ 频率）。按槽压 12 V 估算平均功率约 4.6 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。该系列提供 10 kHz–300 kHz 等多个规格，具体选型需把本工况的峰值需求与冷却条件一并提交厂家核算。",
+   "验收时容易被忽略的是保护动作与恢复：建议在停电、缺水（水冷机型）或模拟打火时观察保护是否及时动作、恢复是否正常。采用脉冲电镀控制结晶，按料带方式核算电流并做好屏蔽；同时确认资料齐全，包括说明书、合格证与接线图。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合LED 支架电镀工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Specifying a High Frequency Pulse Power Supply for LED lead-frame electroplating: contract and acceptance checklist",
+  "en_summary": "LED lead-frame electroplating is a typical application for the High Frequency Pulse Power Supply. The main requirement is power margin, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "LED lead-frame electroplating is a typical application for the High Frequency Pulse Power Supply. The main requirement is power margin, while common field issues include process drift and extra heat in the tank.",
+   "The NH-HF series covers 10 kHz to 300 kHz (up to 1 MHz by model) with IGBT/SiC switching and output filtering for plating, ozone generation, plasma cleaning and etching and semiconductor processes.",
+   "As a worked example, a 319 dm² load at 1.2 A/dm² draws about 383 A average; at 50% duty the peak current is about 766 A at 800 Hz (625 µs pulse width), roughly 4.6 kW average at 12 V. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "spec|6|hf|0|2",
+  "sid": "hf",
+  "scene": "LED 支架电镀"
+ },
+ {
+  "id": "n14",
+  "date": "2026-12-28",
+  "cat": "技术文章",
+  "img": "p26",
+  "title": "双极性脉冲电源的脉宽怎么设？结合不锈钢电解抛光工况讲清计算与边界",
+  "summary": "在不锈钢电解抛光中调双极性脉冲电源，脉宽是调试人员最先动、也最容易动错的参数。理解它的边界，比记一组经验数字更重要。",
+  "body": [
+   "在不锈钢电解抛光中调双极性脉冲电源，脉宽是调试人员最先动、也最容易动错的参数。理解它的边界，比记一组经验数字更重要。",
+   "不锈钢电解抛光的典型难点在于抛光后的表面光洁度。如果处理不好，通常会表现为表面挂灰、过腐蚀、光洁度不足。",
+   "以NH-BP系列双极性脉冲电源为例：NH-BP 系列双极性脉冲电源支持正负幅值、脉宽与占空比独立设定，正负换向速度快，适用于微弧氧化、硬质阳极氧化、电镀、电絮凝与真空镀膜偏压等需要正负交替供电的工艺，可有效抑制极板钝化、改善膜层致密性与结合力。其特点包括防钝化工艺、多段程序；参数方面，输出波形：正负不对称方波 / 双极性，正向脉宽 / 负向脉宽：独立可设。具体型号可按工况进一步确认。",
+   "按本工况核算：有效面积 346 dm²、电流密度 5.8 A/dm² 时，平均电流约 2007 A；占空比 50% 对应的峰值电流约 4014 A，脉冲频率 300 Hz 时脉宽约 1667 μs（脉宽 = 占空比 ÷ 频率）。按槽压 15 V 估算平均功率约 30.1 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。该系列按额定功率等参数分档（10 kW–200 kW），具体档位需结合峰值电流、槽压与负载性质向厂家确认。",
+   "从调试经验看，脉宽的调整要一次只改一个变量，并观察三到五个批次。控制电流密度和抛光时间，采用脉冲或双极性降低棱角过腐蚀；若必须同时改动多个参数，建议做正交试验，避免结果无法归因。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合不锈钢电解抛光工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Setting pulse width for Stainless steel electropolishing: waveform and process window",
+  "en_summary": "Stainless steel electropolishing is a typical application for the Bipolar Pulse Power Supply. The main requirement is pulse width, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Stainless steel electropolishing is a typical application for the Bipolar Pulse Power Supply. The main requirement is pulse width, while common field issues include uneven results between batches.",
+   "The NH-BP bipolar series lets positive and negative amplitude, pulse width and duty be set independently. Fast polarity reversal suits micro-arc oxidation, hard anodizing, plating, electrocoagulation and PVD bias.",
+   "As a worked example, a 346 dm² load at 5.8 A/dm² draws about 2007 A average; at 50% duty the peak current is about 4014 A at 300 Hz (1667 µs pulse width), roughly 30.1 kW average at 15 V. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "param|15|bp|0|2",
+  "sid": "bp",
+  "scene": "不锈钢电解抛光"
  }
 ]
