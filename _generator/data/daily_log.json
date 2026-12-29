@@ -50,5 +50,31 @@
    "https://maichongdiandu.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-28 10:46:22 +0800"
+ },
+ {
+  "date": "2026-12-29",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n15",
+   "n16",
+   "n17"
+  ],
+  "titles": [
+   "连续电镀线选高频脉冲电源：平均电流、峰值电流与冷却方式怎么定",
+   "脉冲电镀电源换季与高湿环境维护：挂镀现场注意点",
+   "占空比与能耗：大电流脉冲电源在连接器电镀的省电逻辑"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n15.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n15.html",
+   "https://maichongdiandu.nhpwr.com/news/n16.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n16.html",
+   "https://maichongdiandu.nhpwr.com/news/n17.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n17.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-29 12:37:13 +0800"
  }
 ]
