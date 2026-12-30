@@ -76,5 +76,31 @@
    "https://maichongdiandu.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-29 12:37:13 +0800"
+ },
+ {
+  "date": "2026-12-30",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n18",
+   "n19",
+   "n20"
+  ],
+  "titles": [
+   "钛合金阳极氧化现场双极性脉冲电源的接地、绝缘与打火保护怎么配",
+   "双极性脉冲电源在铝件硬质阳极氧化产线上的应用：配置、节拍与验收",
+   "晶圆凸块电镀项目验收脉冲电镀电源：空载、带载与连续运行清单"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n18.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n18.html",
+   "https://maichongdiandu.nhpwr.com/news/n19.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n19.html",
+   "https://maichongdiandu.nhpwr.com/news/n20.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n20.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-30 11:27:28 +0800"
  }
 ]

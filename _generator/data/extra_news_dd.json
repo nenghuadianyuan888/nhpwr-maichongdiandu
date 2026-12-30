@@ -232,5 +232,83 @@
   "ck": "energy|2|hc|3|2",
   "sid": "hc",
   "scene": "连接器电镀"
+ },
+ {
+  "id": "n18",
+  "date": "2026-12-30",
+  "cat": "技术文章",
+  "img": "p15",
+  "title": "钛合金阳极氧化现场双极性脉冲电源的接地、绝缘与打火保护怎么配",
+  "summary": "很多双极性脉冲电源的早期故障，来源不是器件本身，而是钛合金阳极氧化现场的散热、绝缘或接线问题。",
+  "body": [
+   "很多双极性脉冲电源的早期故障，来源不是器件本身，而是钛合金阳极氧化现场的散热、绝缘或接线问题。",
+   "做好钛合金阳极氧化的关键，是围绕氧化膜的颜色与均匀性把电源参数与负载特性、冷却及外部条件放在一起考虑，否则颜色偏差、膜层薄、表面发花就会反复出现。",
+   "以NH-BP系列双极性脉冲电源为例：NH-BP 系列双极性脉冲电源支持正负幅值、脉宽与占空比独立设定，正负换向速度快，适用于微弧氧化、硬质阳极氧化、电镀、电絮凝与真空镀膜偏压等需要正负交替供电的工艺，可有效抑制极板钝化、改善膜层致密性与结合力。其特点包括防钝化工艺、快速换向；参数方面，正向脉宽 / 负向脉宽：独立可设，冷却方式：风冷 / 水冷。具体型号可按工况进一步确认。",
+   "以 20 kW 级负载、成膜电压 480 V 为例：平均电流约 42 A，占空比 50% 时峰值电流约 84 A；频率取 1000 Hz 对应脉宽约 500 μs。双极性或换向脉冲下，正脉冲负责成膜、负脉冲负责修复与降温，正负幅值与脉宽需由试片确定。按上述核算，可在 NH-BP 系列中选择 30 kW 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "安全上要做三件事：电源与柜体可靠接地；输出线缆、铜排截面按峰值电流与温升核算并保留余量；高湿或高粉尘环境定期检查绝缘电阻。按目标颜色对应电压设置，采用恒压脉冲输出并保证清洗干燥，保护阈值不要随意放宽。",
+   "如果项目正在选型或改造阶段，建议先把氧化膜的颜色与均匀性相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "Safety, grounding and protection for a Bipolar Pulse Power Supply in Titanium anodizing",
+  "en_summary": "Titanium anodizing is a typical application for the Bipolar Pulse Power Supply. The main requirement is rise time, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Titanium anodizing is a typical application for the Bipolar Pulse Power Supply. The main requirement is rise time, while common field issues include uneven results between batches.",
+   "The NH-BP bipolar series lets positive and negative amplitude, pulse width and duty be set independently. Fast polarity reversal suits micro-arc oxidation, hard anodizing, plating, electrocoagulation and PVD bias.",
+   "For a 20 kW load at 480 V, the average current is about 42 A and the peak current about 84 A at 50% duty (1000 Hz, 500 µs). Under bipolar pulsing the positive pulse builds the film and the negative pulse repairs and cools it. Practical tip: run a coupon test before fixing the production recipe. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "safety|18|bp|0|3",
+  "sid": "bp",
+  "scene": "钛合金阳极氧化"
+ },
+ {
+  "id": "n19",
+  "date": "2026-12-30",
+  "cat": "行业应用",
+  "img": "p9",
+  "title": "双极性脉冲电源在铝件硬质阳极氧化产线上的应用：配置、节拍与验收",
+  "summary": "把双极性脉冲电源用在铝件硬质阳极氧化，设备能不能发挥效果，取决于工艺配套与日常管理。本文从配置、调试到验收梳理要点。",
+  "body": [
+   "把双极性脉冲电源用在铝件硬质阳极氧化，设备能不能发挥效果，取决于工艺配套与日常管理。本文从配置、调试到验收梳理要点。",
+   "铝件硬质阳极氧化对电源的核心要求是硬质膜层的厚度与耐磨性，现场常见的问题是表面烧焦、膜厚不足、槽液温升快。",
+   "针对这类需求，可参考NH-BP系列：NH-BP 系列双极性脉冲电源支持正负幅值、脉宽与占空比独立设定，正负换向速度快，适用于微弧氧化、硬质阳极氧化、电镀、电絮凝与真空镀膜偏压等需要正负交替供电的工艺，可有效抑制极板钝化、改善膜层致密性与结合力。该系列在结构上强调多段程序与通讯与记录，典型参数如「正向电压：0–750 V（按机型）」「频率：10 Hz–10 kHz」。",
+   "以 200 kW 级负载、成膜电压 520 V 为例：平均电流约 385 A，占空比 60% 时峰值电流约 642 A；频率取 200 Hz 对应脉宽约 3000 μs。双极性或换向脉冲下，正脉冲负责成膜、负脉冲负责修复与降温，正负幅值与脉宽需由试片确定。按上述核算，可在 NH-BP 系列中选择 200 kW 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "从配置上看，双极性脉冲电源需要与槽体或电极、挂具、冷却和控制系统一并考虑。采用高压脉冲并设置多段升压程序，槽液温度控制在 0–5 ℃；同时根据产能确定是否需要多路输出或母排连接。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合铝件硬质阳极氧化工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Applying a Bipolar Pulse Power Supply to Aluminum hard anodizing: configuration and acceptance",
+  "en_summary": "Aluminum hard anodizing is a typical application for the Bipolar Pulse Power Supply. The main requirement is energy efficiency, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Aluminum hard anodizing is a typical application for the Bipolar Pulse Power Supply. The main requirement is energy efficiency, while common field issues include process drift and extra heat in the tank.",
+   "The NH-BP bipolar series lets positive and negative amplitude, pulse width and duty be set independently. Fast polarity reversal suits micro-arc oxidation, hard anodizing, plating, electrocoagulation and PVD bias.",
+   "For a 200 kW load at 520 V, the average current is about 385 A and the peak current about 642 A at 60% duty (200 Hz, 3000 µs). Under bipolar pulsing the positive pulse builds the film and the negative pulse repairs and cools it. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "apply|12|bp|0|3",
+  "sid": "bp",
+  "scene": "铝件硬质阳极氧化"
+ },
+ {
+  "id": "n20",
+  "date": "2026-12-30",
+  "cat": "选型指南",
+  "img": "p18",
+  "title": "晶圆凸块电镀项目验收脉冲电镀电源：空载、带载与连续运行清单",
+  "summary": "晶圆凸块电镀采购脉冲电镀电源，技术协议写得越具体，到货后越少扯皮。以下是围绕凸块高度均匀性与填充效率需要写清的条款。",
+  "body": [
+   "晶圆凸块电镀采购脉冲电镀电源，技术协议写得越具体，到货后越少扯皮。以下是围绕凸块高度均匀性与填充效率需要写清的条款。",
+   "晶圆凸块电镀的典型难点在于凸块高度均匀性与填充效率。如果处理不好，通常会表现为晶圆内厚度偏差大、镀层空洞、添加剂失衡。",
+   "以NH-PL系列脉冲电镀电源为例：NH-PL 系列脉冲电镀电源专为电镀槽位设计，输出电流 500 A–5000 A，支持单脉冲、脉冲群与换向脉冲，通过合理的频率、占空比与峰值电流改善镀层致密性、均镀能力与深孔覆盖，适用于五金、PCB、连接器与装饰电镀。其特点包括参数可编程、恒流恒压控制；参数方面，控制模式：恒流 / 恒压，脉冲频率：10 Hz–10 kHz。具体型号可按工况进一步确认。",
+   "按本工况核算：有效面积 273 dm²、电流密度 3.0 A/dm² 时，平均电流约 819 A；占空比 20% 对应的峰值电流约 4095 A，脉冲频率 300 Hz 时脉宽约 667 μs（脉宽 = 占空比 ÷ 频率）。按槽压 15 V 估算平均功率约 12.3 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-PL 系列中选择 5000 A 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "验收时容易被忽略的是保护动作与恢复：建议在停电、缺水（水冷机型）或模拟打火时观察保护是否及时动作、恢复是否正常。采用高频或脉冲群，配合屏蔽板和精密电流分布控制；同时确认资料齐全，包括说明书、合格证与接线图。",
+   "文中给出的区间为工程经验参考，最终参数以双方确认的技术协议为准。需要进一步核算时，可提供工件面积、电压、电流与节拍等条件，由济南能华机电工程师协助确认。"
+  ],
+  "en_title": "Acceptance testing of a Pulse Plating Power Supply for Wafer bump electroplating",
+  "en_summary": "Wafer bump electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is power margin, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Wafer bump electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is power margin, while common field issues include uneven results between batches.",
+   "The NH-PL pulse plating rectifier is designed for plating tanks: 500 A to 5000 A, single pulse, pulse burst and reversing pulse modes to improve density, throwing power and through-hole coverage.",
+   "As a worked example, a 273 dm² load at 3.0 A/dm² draws about 819 A average; at 20% duty the peak current is about 4095 A at 300 Hz (667 µs pulse width), roughly 12.3 kW average at 15 V. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "spec|7|pl|2|2",
+  "sid": "pl",
+  "scene": "晶圆凸块电镀"
  }
 ]

@@ -28,5 +28,15 @@
   },
   "bing": {},
   "time": "2026-12-29 12:37:14"
+ },
+ {
+  "host": "maichongdiandu.nhpwr.com",
+  "urls": 8,
+  "indexnow": {
+   "status": 200,
+   "body": ""
+  },
+  "bing": {},
+  "time": "2026-12-30 11:27:28"
  }
 ]
