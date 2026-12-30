@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-29T16:49:39+08:00",
+  "updated_at": "2026-12-30T16:37:56+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -209,11 +209,53 @@
       "http_status": 200,
       "verified_at": "2026-12-29T16:49:39+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "yeet.md",
+      "topic_title": "晶圆凸块电镀项目验收脉冲电镀电源：空载、带载与连续运行清单",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n20.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://yeet.md/s/QkSXsSBv",
+      "status": "published",
+      "link_verified": true,
+      "rel": "ugc nofollow noopener noreferrer",
+      "http_status": 200,
+      "verified_at": "2026-12-30T16:37:50+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "rentry.org",
+      "topic_title": "晶圆凸块电镀项目验收脉冲电镀电源：空载、带载与连续运行清单",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n20.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://rentry.org/d8upbkmc",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-30T16:37:53+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "markdown.page",
+      "topic_title": "晶圆凸块电镀项目验收脉冲电镀电源：空载、带载与连续运行清单",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n20.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://markdown.page/uPBF0P1Z",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-30T16:37:56+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 14,
-    "published": 11,
+    "total": 17,
+    "published": 14,
     "submitted_unverified": 1,
     "failed": 1,
     "platforms": [
