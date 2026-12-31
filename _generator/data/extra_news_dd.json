@@ -310,5 +310,83 @@
   "ck": "spec|7|pl|2|2",
   "sid": "pl",
   "scene": "晶圆凸块电镀"
+ },
+ {
+  "id": "n21",
+  "date": "2026-12-31",
+  "cat": "行业应用",
+  "img": "p11",
+  "title": "占空比与能耗：脉冲电镀电源在模具电镀的省电逻辑",
+  "summary": "模具电镀改造为脉冲电镀电源后到底能省多少电？需要把电源损耗、槽液温升和药剂消耗放在一起算。",
+  "body": [
+   "模具电镀改造为脉冲电镀电源后到底能省多少电？需要把电源损耗、槽液温升和药剂消耗放在一起算。",
+   "模具电镀对电源的核心要求是镀层硬度与棱角均匀性，现场常见的问题是棱角镀层堆积、凹槽镀层偏薄。",
+   "针对这类需求，可参考NH-PL系列：NH-PL 系列脉冲电镀电源专为电镀槽位设计，输出电流 500 A–5000 A，支持单脉冲、脉冲群与换向脉冲，通过合理的频率、占空比与峰值电流改善镀层致密性、均镀能力与深孔覆盖，适用于五金、PCB、连接器与装饰电镀。该系列在结构上强调恒流恒压控制与多路输出，典型参数如「保护功能：过流 / 过压 / 过温 / 短路 / 反接」「输出电流：500 A–5000 A（按档位）」。",
+   "按本工况核算：有效面积 438 dm²、电流密度 4.5 A/dm² 时，平均电流约 1971 A；占空比 60% 对应的峰值电流约 3285 A，脉冲频率 1500 Hz 时脉宽约 400 μs（脉宽 = 占空比 ÷ 频率）。按槽压 12 V 估算平均功率约 23.7 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-PL 系列中选择 5000 A 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "能耗的大头往往在平均电流和槽压上，平均电流的合理设置能减少无效发热。把脉冲电镀电源的平均功率、冷却电费与药剂消耗放在同一张表里比较，才能看出真实收益。",
+   "文中给出的区间为工程经验参考，最终参数以双方确认的技术协议为准。需要进一步核算时，可提供工件面积、电压、电流与节拍等条件，由济南能华机电工程师协助确认。"
+  ],
+  "en_title": "Where the energy goes with a Pulse Plating Power Supply in Mold electroplating",
+  "en_summary": "Mold electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is average current, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Mold electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is average current, while common field issues include uneven results between batches.",
+   "The NH-PL pulse plating rectifier is designed for plating tanks: 500 A to 5000 A, single pulse, pulse burst and reversing pulse modes to improve density, throwing power and through-hole coverage.",
+   "As a worked example, a 438 dm² load at 4.5 A/dm² draws about 1971 A average; at 60% duty the peak current is about 3285 A at 1500 Hz (400 µs pulse width), roughly 23.7 kW average at 12 V. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "energy|4|pl|3|1",
+  "sid": "pl",
+  "scene": "模具电镀"
+ },
+ {
+  "id": "n22",
+  "date": "2026-12-31",
+  "cat": "选型指南",
+  "img": "p12",
+  "title": "不锈钢电解抛光扩产时脉冲电镀电源怎么扩容？模块并联与余量核算",
+  "summary": "不锈钢电解抛光产能提升后，脉冲电镀电源的选型余量、进线容量和冷却方式都要跟着重新评估。",
+  "body": [
+   "不锈钢电解抛光产能提升后，脉冲电镀电源的选型余量、进线容量和冷却方式都要跟着重新评估。",
+   "在不锈钢电解抛光中，工艺人员最关心的指标是抛光后的表面光洁度；一旦参数与负载不匹配，容易出现表面挂灰、过腐蚀、光洁度不足。",
+   "NH-PL系列的定位可以概括为：NH-PL 系列脉冲电镀电源专为电镀槽位设计，输出电流 500 A–5000 A，支持单脉冲、脉冲群与换向脉冲，通过合理的频率、占空比与峰值电流改善镀层致密性、均镀能力与深孔覆盖，适用于五金、PCB、连接器与装饰电镀。选型时重点核对电镀专用波形与恒流恒压控制，并对照「冷却方式：风冷 / 水冷」「占空比：10%–90% 可设」等指标。",
+   "按本工况核算：有效面积 83 dm²、电流密度 4.1 A/dm² 时，平均电流约 340 A；占空比 80% 对应的峰值电流约 425 A，脉冲频率 800 Hz 时脉宽约 1000 μs（脉宽 = 占空比 ÷ 频率）。按槽压 12 V 估算平均功率约 4.1 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-PL 系列中选择 500 A 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "多台脉冲电镀电源并联时要注意均流与同步：输出线缆长度与阻抗尽量一致，触发信号统一分配；若工艺需要多槽独立控制，则优先按槽分开供电，避免相互干扰。",
+   "如果项目正在选型或改造阶段，建议先把抛光后的表面光洁度相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "Adding capacity with a Pulse Plating Power Supply in Stainless steel electropolishing",
+  "en_summary": "Stainless steel electropolishing is a typical application for the Pulse Plating Power Supply. The main requirement is peak current, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "Stainless steel electropolishing is a typical application for the Pulse Plating Power Supply. The main requirement is peak current, while common field issues include process drift and extra heat in the tank.",
+   "The NH-PL pulse plating rectifier is designed for plating tanks: 500 A to 5000 A, single pulse, pulse burst and reversing pulse modes to improve density, throwing power and through-hole coverage.",
+   "As a worked example, a 83 dm² load at 4.1 A/dm² draws about 340 A average; at 80% duty the peak current is about 425 A at 800 Hz (1000 µs pulse width), roughly 4.1 kW average at 12 V. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "expand|15|pl|0|1",
+  "sid": "pl",
+  "scene": "不锈钢电解抛光"
+ },
+ {
+  "id": "n23",
+  "date": "2026-12-31",
+  "cat": "技术文章",
+  "img": "p19",
+  "title": "脉冲电镀电源输出线缆与母排选型：连续电镀线的回路压降核算",
+  "summary": "连续电镀线现场使用脉冲电镀电源，电气安全、冷却和联锁保护缺一不可。",
+  "body": [
+   "连续电镀线现场使用脉冲电镀电源，电气安全、冷却和联锁保护缺一不可。",
+   "连续电镀线对电源的核心要求是高速镀层均匀性与节拍控制，现场常见的问题是高速运行时镀层变薄、颜色不均、线头偏差。",
+   "NH-PL系列的定位可以概括为：NH-PL 系列脉冲电镀电源专为电镀槽位设计，输出电流 500 A–5000 A，支持单脉冲、脉冲群与换向脉冲，通过合理的频率、占空比与峰值电流改善镀层致密性、均镀能力与深孔覆盖，适用于五金、PCB、连接器与装饰电镀。选型时重点核对产线对接与恒流恒压控制，并对照「保护功能：过流 / 过压 / 过温 / 短路 / 反接」「占空比：10%–90% 可设」等指标。",
+   "按本工况核算：有效面积 499 dm²、电流密度 1.2 A/dm² 时，平均电流约 599 A；占空比 20% 对应的峰值电流约 2995 A，脉冲频率 1000 Hz 时脉宽约 200 μs（脉宽 = 占空比 ÷ 频率）。按槽压 10 V 估算平均功率约 6.0 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-PL 系列中选择 5000 A 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "输出线缆的压降会直接吃掉工艺余量。按峰值电流、线路长度和允许压降反推截面，并让正负极线缆对称布置，减少回路电感。采用高频脉冲电源，配合产线速度同步调节电流并监测电流波形，线缆端子定期复紧。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合连续电镀线工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Safety, grounding and protection for a Pulse Plating Power Supply in Reel-to-reel plating line",
+  "en_summary": "Reel-to-reel plating line is a typical application for the Pulse Plating Power Supply. The main requirement is loop voltage drop, while common field issues include reproducibility problems when parameters are copied from another line.",
+  "en_body": [
+   "Reel-to-reel plating line is a typical application for the Pulse Plating Power Supply. The main requirement is loop voltage drop, while common field issues include reproducibility problems when parameters are copied from another line.",
+   "The NH-PL pulse plating rectifier is designed for plating tanks: 500 A to 5000 A, single pulse, pulse burst and reversing pulse modes to improve density, throwing power and through-hole coverage.",
+   "As a worked example, a 499 dm² load at 1.2 A/dm² draws about 599 A average; at 20% duty the peak current is about 2995 A at 1000 Hz (200 µs pulse width), roughly 6.0 kW average at 10 V. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "safety|11|pl|3|0",
+  "sid": "pl",
+  "scene": "连续电镀线"
  }
 ]

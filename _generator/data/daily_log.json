@@ -102,5 +102,31 @@
    "https://maichongdiandu.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-30 11:27:28 +0800"
+ },
+ {
+  "date": "2026-12-31",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n21",
+   "n22",
+   "n23"
+  ],
+  "titles": [
+   "占空比与能耗：脉冲电镀电源在模具电镀的省电逻辑",
+   "不锈钢电解抛光扩产时脉冲电镀电源怎么扩容？模块并联与余量核算",
+   "脉冲电镀电源输出线缆与母排选型：连续电镀线的回路压降核算"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n21.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n21.html",
+   "https://maichongdiandu.nhpwr.com/news/n22.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n22.html",
+   "https://maichongdiandu.nhpwr.com/news/n23.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n23.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "run_at": "2026-12-31 11:38:48 +0800"
  }
 ]
