@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2026-12-30T16:37:56+08:00",
+  "updated_at": "2026-12-31T16:34:52+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -251,13 +251,55 @@
       "http_status": 200,
       "verified_at": "2026-12-30T16:37:56+08:00",
       "error": ""
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "yeet.md",
+      "topic_title": "脉冲电镀电源输出线缆与母排选型：连续电镀线的回路压降核算",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n23.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "",
+      "status": "failed",
+      "link_verified": false,
+      "rel": "",
+      "http_status": null,
+      "verified_at": "",
+      "error": "RuntimeError: yeet.md HTTP 422: {\"error\":\"Too many recent snapshots link to nhpwr.com. Remove that link, or sign in with GitHub at yeet.md and publish from there.\",\"code\":\"repeated-site\",\"site"
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "rentry.org",
+      "topic_title": "脉冲电镀电源输出线缆与母排选型：连续电镀线的回路压降核算",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n23.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://rentry.org/mi4wsiin",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2026-12-31T16:34:49+08:00",
+      "error": ""
+    },
+    {
+      "date": "2026-12-31",
+      "platform": "markdown.page",
+      "topic_title": "脉冲电镀电源输出线缆与母排选型：连续电镀线的回路压降核算",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n23.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://markdown.page/6CYeluVW",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2026-12-31T16:34:52+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 17,
-    "published": 14,
+    "total": 20,
+    "published": 16,
     "submitted_unverified": 1,
-    "failed": 1,
+    "failed": 2,
     "platforms": [
       "chipjourney",
       "develif",
