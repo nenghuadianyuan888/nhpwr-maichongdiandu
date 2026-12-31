@@ -1,0 +1,19 @@
+[
+ {
+  "site": "dd",
+  "count": 3000,
+  "first_id": "n24",
+  "last_id": "n3023",
+  "start_date": "2026-01-02",
+  "end_date": "2026-12-26",
+  "kw_added": 3400,
+  "kw_stats": {
+   "total": 4200,
+   "pending": 1200,
+   "used": 3000,
+   "skipped": 0,
+   "updated": "2026-12-31"
+  },
+  "run_at": "2026-12-31 20:34:47"
+ }
+]
