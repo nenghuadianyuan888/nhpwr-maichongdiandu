@@ -84388,5 +84388,86 @@
   "sid": "bp",
   "scene": "铝件硬质阳极氧化",
   "kw": "3kW方波双极性脉冲电镀电源"
+ },
+ {
+  "id": "n3024",
+  "date": "2027-01-01",
+  "cat": "选型指南",
+  "img": "p24",
+  "title": "12V 1000A 脉冲电镀设备：LED 支架电镀工况下的占空比核算与NH-PL系列选型要点",
+  "summary": "12V 1000A 脉冲电镀设备：LED 支架电镀用脉冲电镀电源，最常见的分歧集中在镀层反射率与可焊性上。把这一步算清楚，选型和验收都会顺畅很多。",
+  "body": [
+   "12V 1000A 脉冲电镀设备：LED 支架电镀用脉冲电镀电源，最常见的分歧集中在镀层反射率与可焊性上。把这一步算清楚，选型和验收都会顺畅很多。",
+   "LED 支架电镀对电源的核心要求是镀层反射率与可焊性，现场常见的问题是发黑变暗、镀层疏松、可焊性下降。",
+   "NH-PL系列的定位可以概括为：NH-PL 系列脉冲电镀电源专为电镀槽位设计，输出电流 500 A–5000 A，支持单脉冲、脉冲群与换向脉冲，通过合理的频率、占空比与峰值电流改善镀层致密性、均镀能力与深孔覆盖，适用于五金、PCB、连接器与装饰电镀。选型时重点核对恒流恒压控制与电镀专用波形，并对照「输出电流：500 A–5000 A（按档位）」「输出电压：0–24 V（按机型）」等指标。",
+   "按本工况核算：有效面积 184 dm²、电流密度 3.5 A/dm² 时，平均电流约 644 A；占空比 70% 对应的峰值电流约 920 A，脉冲频率 1500 Hz 时脉宽约 467 μs（脉宽 = 占空比 ÷ 频率）。按槽压 6 V 估算平均功率约 3.9 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-PL 系列中选择 1000 A 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "落到脉冲电镀电源的选择上，先看容量再看波形：容量按镀层反射率与可焊性的核算值取，波形按工艺要求选单极性、双极性或可编程多段。采用脉冲电镀控制结晶，按料带方式核算电流并做好屏蔽，这一步最好由工艺与设备人员共同确认。",
+   "如果项目正在选型或改造阶段，建议先把镀层反射率与可焊性相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "How to choose a Pulse Plating Power Supply for LED lead-frame electroplating: duty cycle explained",
+  "en_summary": "LED lead-frame electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+  "en_body": [
+   "LED lead-frame electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is duty cycle, while common field issues include process drift and extra heat in the tank.",
+   "The NH-PL pulse plating rectifier is designed for plating tanks: 500 A to 5000 A, single pulse, pulse burst and reversing pulse modes to improve density, throwing power and through-hole coverage.",
+   "As a worked example, a 184 dm² load at 3.5 A/dm² draws about 644 A average; at 70% duty the peak current is about 920 A at 1500 Hz (467 µs pulse width), roughly 3.9 kW average at 6 V. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|12V 1000A 脉冲电镀设备",
+  "sid": "pl",
+  "scene": "LED 支架电镀",
+  "kw": "12V 1000A 脉冲电镀设备"
+ },
+ {
+  "id": "n3025",
+  "date": "2027-01-01",
+  "cat": "选型指南",
+  "img": "p21",
+  "title": "高频双极性脉冲电镀电源批发：功能性电镀工况下的输出波形核算与NH-HC系列选型要点",
+  "summary": "高频双极性脉冲电镀电源批发：签合同前把大电流脉冲电源的关键参数、接口和保护要求落到纸面上，是功能性电镀项目顺利交付的前提。",
+  "body": [
+   "高频双极性脉冲电镀电源批发：签合同前把大电流脉冲电源的关键参数、接口和保护要求落到纸面上，是功能性电镀项目顺利交付的前提。",
+   "做好功能性电镀的关键，是围绕耐磨和导电等镀层的性能把电源参数与负载特性、冷却及外部条件放在一起考虑，否则性能不达标、厚度偏差、内应力大就会反复出现。",
+   "针对这类需求，可参考NH-HC系列：NH-HC 系列大电流脉冲电源面向电镀、电解抛光、脉冲充磁、电磁成形与激光泵浦等低压大电流负载，输出电流 1 kA–10 kA，低回路阻抗设计，铜排或母排输出，可选水冷与强制风冷，支持多路并联与外部触发。该系列在结构上强调水冷 / 风冷与低回路阻抗，典型参数如「占空比：可按工艺设定并限制最大平均电流」「保护功能：过流 / 过温 / 缺水 / 短路 / 反接」。",
+   "按本工况核算：有效面积 415 dm²、电流密度 3.1 A/dm² 时，平均电流约 1286 A；占空比 30% 对应的峰值电流约 4287 A，脉冲频率 800 Hz 时脉宽约 375 μs（脉宽 = 占空比 ÷ 频率）。按槽压 8 V 估算平均功率约 10.3 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-HC 系列中选择 5 kA 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "到厂验收可按三步做：① 空载通电，检查面板、保护与通讯；② 带假负载或实际负载，核对输出波形与波形；③ 连续运行数小时，记录温升与稳定性。采用脉冲电镀细化晶粒、降低内应力，根据性能指标确定工艺窗口，验收记录由双方签字确认。",
+   "以上方法可按现场条件调整，具体参数以试片或试产结果为准。济南能华机电（NH POWER）可结合功能性电镀工况提供选型核算与技术协议支持。"
+  ],
+  "en_title": "Specifying a High Current Pulse Power Supply for Functional electroplating: contract and acceptance checklist",
+  "en_summary": "Functional electroplating is a typical application for the High Current Pulse Power Supply. The main requirement is output waveform, while common field issues include reproducibility problems when parameters are copied from another line.",
+  "en_body": [
+   "Functional electroplating is a typical application for the High Current Pulse Power Supply. The main requirement is output waveform, while common field issues include reproducibility problems when parameters are copied from another line.",
+   "The NH-HC series delivers 1 kA to 10 kA at low voltage for plating, electropolishing, pulse magnetizing, electromagnetic forming and laser pumping. Low loop impedance, busbar output, water or forced-air cooling, multi-channel and external trigger options.",
+   "As a worked example, a 415 dm² load at 3.1 A/dm² draws about 1286 A average; at 30% duty the peak current is about 4287 A at 800 Hz (375 µs pulse width), roughly 10.3 kW average at 8 V. Practical tip: change one parameter at a time and record the result. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|高频双极性脉冲电镀电源批发",
+  "sid": "hc",
+  "scene": "功能性电镀",
+  "kw": "高频双极性脉冲电镀电源批发"
+ },
+ {
+  "id": "n3026",
+  "date": "2027-01-01",
+  "cat": "选型指南",
+  "img": "p2",
+  "title": "24V 1000A 微弧氧化脉冲电源：晶圆凸块电镀工况下的功率余量核算与NH-PL系列选型要点",
+  "summary": "24V 1000A 微弧氧化脉冲电源：不少用户给晶圆凸块电镀配电源时先问价格，其实更应先确认凸块高度均匀性与填充效率。本文以脉冲电镀电源为例，说明晶圆凸块电镀的选型抓手。",
+  "body": [
+   "24V 1000A 微弧氧化脉冲电源：不少用户给晶圆凸块电镀配电源时先问价格，其实更应先确认凸块高度均匀性与填充效率。本文以脉冲电镀电源为例，说明晶圆凸块电镀的选型抓手。",
+   "晶圆凸块电镀对电源的核心要求是凸块高度均匀性与填充效率，现场常见的问题是晶圆内厚度偏差大、镀层空洞、添加剂失衡。",
+   "NH-PL系列的定位可以概括为：NH-PL 系列脉冲电镀电源专为电镀槽位设计，输出电流 500 A–5000 A，支持单脉冲、脉冲群与换向脉冲，通过合理的频率、占空比与峰值电流改善镀层致密性、均镀能力与深孔覆盖，适用于五金、PCB、连接器与装饰电镀。选型时重点核对多路输出与产线对接，并对照「输出电流：500 A–5000 A（按档位）」「保护功能：过流 / 过压 / 过温 / 短路 / 反接」等指标。",
+   "按本工况核算：有效面积 125 dm²、电流密度 5.7 A/dm² 时，平均电流约 712 A；占空比 20% 对应的峰值电流约 3560 A，脉冲频率 1500 Hz 时脉宽约 133 μs（脉宽 = 占空比 ÷ 频率）。按槽压 8 V 估算平均功率约 5.7 kW；选型时用峰值电流校核输出能力、用平均电流核算发热与线缆，并预留 20% 左右余量。按上述核算，可在 NH-PL 系列中选择 5000 A 档位；考虑 20% 左右余量时，建议结合扩产计划确认是否再上调一档。",
+   "实际操作中，可按“算需求—定波形—核冷却—签协议”的顺序推进。需要提醒的是，采用高频或脉冲群，配合屏蔽板和精密电流分布控制；同时给脉冲电镀电源的功率余量留出调整余量，避免量产时没有优化空间。",
+   "如果项目正在选型或改造阶段，建议先把凸块高度均匀性与填充效率相关的工况数据整理成表，再与厂家逐项确认。济南能华机电脉冲电源团队可按实际负载给出配置建议。"
+  ],
+  "en_title": "Selecting a Pulse Plating Power Supply for Wafer bump electroplating: duty cycle, frequency and cooling",
+  "en_summary": "Wafer bump electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is power margin, while common field issues include uneven results between batches.",
+  "en_body": [
+   "Wafer bump electroplating is a typical application for the Pulse Plating Power Supply. The main requirement is power margin, while common field issues include uneven results between batches.",
+   "The NH-PL pulse plating rectifier is designed for plating tanks: 500 A to 5000 A, single pulse, pulse burst and reversing pulse modes to improve density, throwing power and through-hole coverage.",
+   "As a worked example, a 125 dm² load at 5.7 A/dm² draws about 712 A average; at 20% duty the peak current is about 3560 A at 1500 Hz (133 µs pulse width), roughly 5.7 kW average at 8 V. Practical tip: keep at least 20% margin on current or voltage. Jinan Nenghua Mechanical & Electrical (NH POWER) provides selection support and technical agreements based on actual load data."
+  ],
+  "ck": "kw|24V 1000A 微弧氧化脉冲电源",
+  "sid": "pl",
+  "scene": "晶圆凸块电镀",
+  "kw": "24V 1000A 微弧氧化脉冲电源"
  }
 ]

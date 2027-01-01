@@ -128,5 +128,43 @@
    "https://maichongdiandu.nhpwr.com/en/news/index.html"
   ],
   "run_at": "2026-12-31 11:38:48 +0800"
+ },
+ {
+  "date": "2027-01-01",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n3024",
+   "n3025",
+   "n3026"
+  ],
+  "titles": [
+   "12V 1000A 脉冲电镀设备：LED 支架电镀工况下的占空比核算与NH-PL系列选型要点",
+   "高频双极性脉冲电镀电源批发：功能性电镀工况下的输出波形核算与NH-HC系列选型要点",
+   "24V 1000A 微弧氧化脉冲电源：晶圆凸块电镀工况下的功率余量核算与NH-PL系列选型要点"
+  ],
+  "keywords": [
+   "12V 1000A 脉冲电镀设备",
+   "高频双极性脉冲电镀电源批发",
+   "24V 1000A 微弧氧化脉冲电源"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n3024.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n3024.html",
+   "https://maichongdiandu.nhpwr.com/news/n3025.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n3025.html",
+   "https://maichongdiandu.nhpwr.com/news/n3026.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n3026.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "kw": {
+   "total": 4200,
+   "pending": 1197,
+   "used": 3003,
+   "skipped": 0,
+   "updated": "2027-01-01"
+  },
+  "run_at": "2027-01-01 11:52:28 +0800"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
   {
    "kw": "脉冲电镀电源选型",
@@ -19316,10 +19316,10 @@
    "si": 6,
    "sid": "pl",
    "fi": 1,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-01",
+   "id": "n3024"
   },
   {
    "kw": "12V 2000A 脉冲电镀电源",
@@ -21464,10 +21464,10 @@
    "si": 7,
    "sid": "pl",
    "fi": 2,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-01",
+   "id": "n3026"
   },
   {
    "kw": "24V 1000A 脉冲电镀设备",
@@ -47924,10 +47924,10 @@
    "si": 8,
    "sid": "hc",
    "fi": 1,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-01",
+   "id": "n3025"
   },
   {
    "kw": "高频换向脉冲电镀电源厂家",
