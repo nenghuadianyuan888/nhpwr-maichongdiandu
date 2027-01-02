@@ -7,7 +7,7 @@
     "public_page_verification_required": true,
     "credential_policy": "no private tokens or cookies stored; public URLs only"
   },
-  "updated_at": "2027-01-01T16:54:06+08:00",
+  "updated_at": "2027-01-02T16:28:54+08:00",
   "entries": [
     {
       "date": "2026-12-27",
@@ -1730,13 +1730,55 @@
       "http_status": 200,
       "verified_at": "2027-01-01T16:54:06+08:00",
       "error": ""
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "yeet.md",
+      "topic_title": "24V 2000A 脉冲电镀设备：电解去毛刺工况下的峰值电流核算与NH-PL系列选型要点",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n3029.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "",
+      "status": "failed",
+      "link_verified": false,
+      "rel": "",
+      "http_status": null,
+      "verified_at": "",
+      "error": "RuntimeError: yeet.md HTTP 422: {\"error\":\"Too many recent snapshots link to nhpwr.com. Remove that link, or sign in with GitHub at yeet.md and publish from there.\",\"code\":\"repeated-site\",\"site"
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "rentry.org",
+      "topic_title": "24V 2000A 脉冲电镀设备：电解去毛刺工况下的峰值电流核算与NH-PL系列选型要点",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n3029.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://rentry.org/q2o9387k",
+      "status": "published",
+      "link_verified": true,
+      "rel": "",
+      "http_status": 200,
+      "verified_at": "2027-01-02T16:28:51+08:00",
+      "error": ""
+    },
+    {
+      "date": "2027-01-02",
+      "platform": "markdown.page",
+      "topic_title": "24V 2000A 脉冲电镀设备：电解去毛刺工况下的峰值电流核算与NH-PL系列选型要点",
+      "article_url": "https://maichongdiandu.nhpwr.com/news/n3029.html",
+      "target_url": "https://maichongdiandu.nhpwr.com/",
+      "public_url": "https://markdown.page/T-30nGQ5",
+      "status": "published",
+      "link_verified": true,
+      "rel": "nofollow noopener ugc",
+      "http_status": 200,
+      "verified_at": "2027-01-02T16:28:54+08:00",
+      "error": ""
     }
   ],
   "summary": {
-    "total": 116,
-    "published": 99,
+    "total": 119,
+    "published": 101,
     "submitted_unverified": 3,
-    "failed": 13,
+    "failed": 14,
     "platforms": [
       "activesearchresults",
       "chipjourney",
