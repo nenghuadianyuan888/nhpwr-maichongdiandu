@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
   {
    "kw": "脉冲电镀电源选型",
@@ -6224,10 +6224,10 @@
    "si": 16,
    "sid": "ha",
    "fi": 1,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-02",
+   "id": "n3028"
   },
   {
    "kw": "山东双极性脉冲电镀电源品牌",
@@ -12044,10 +12044,10 @@
    "si": 9,
    "sid": "hf",
    "fi": 1,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-02",
+   "id": "n3027"
   },
   {
    "kw": "20kW 换向脉冲电镀电源",
@@ -21596,10 +21596,10 @@
    "si": 17,
    "sid": "pl",
    "fi": 0,
-   "status": "pending",
+   "status": "used",
    "created": "2026-12-31",
-   "used_date": "",
-   "id": ""
+   "used_date": "2027-01-02",
+   "id": "n3029"
   },
   {
    "kw": "24V 3000A 脉冲电镀电源",

@@ -166,5 +166,43 @@
    "updated": "2027-01-01"
   },
   "run_at": "2027-01-01 11:52:28 +0800"
+ },
+ {
+  "date": "2027-01-02",
+  "site": "dd",
+  "count": 3,
+  "ids": [
+   "n3027",
+   "n3028",
+   "n3029"
+  ],
+  "titles": [
+   "20kW 双极性脉冲电镀电源：从滚镀工况表到输出波形的选型清单",
+   "济南双极性脉冲电镀电源品牌选型要点：铜件电解抛光项目的输出波形与NH-HA系列对照",
+   "24V 2000A 脉冲电镀设备：电解去毛刺工况下的峰值电流核算与NH-PL系列选型要点"
+  ],
+  "keywords": [
+   "20kW 双极性脉冲电镀电源",
+   "济南双极性脉冲电镀电源品牌",
+   "24V 2000A 脉冲电镀设备"
+  ],
+  "urls": [
+   "https://maichongdiandu.nhpwr.com/news/n3027.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n3027.html",
+   "https://maichongdiandu.nhpwr.com/news/n3028.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n3028.html",
+   "https://maichongdiandu.nhpwr.com/news/n3029.html",
+   "https://maichongdiandu.nhpwr.com/en/news/n3029.html",
+   "https://maichongdiandu.nhpwr.com/news/index.html",
+   "https://maichongdiandu.nhpwr.com/en/news/index.html"
+  ],
+  "kw": {
+   "total": 4200,
+   "pending": 1194,
+   "used": 3006,
+   "skipped": 0,
+   "updated": "2027-01-02"
+  },
+  "run_at": "2027-01-02 11:27:01 +0800"
  }
 ]
